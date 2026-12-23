@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>제출 확인</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wide">
+    <h1 id="title">제출 확인</h1>
+    <p id="message" role="alert"></p>
+    <form id="login" hidden>
+      <label>비밀번호 <input id="password" type="password" autocomplete="current-password" required></label>
+      <button class="main">로그인</button>
+    </form>
+    <div id="panel" hidden>
+      <p><button id="refresh">새로고침</button></p>
+      <div id="list"></div>
+    </div>
+  </main>
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>
